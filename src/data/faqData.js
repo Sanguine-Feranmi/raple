@@ -1,0 +1,10 @@
+import { Layers, PenTool, Rocket, MessageSquare, Shield, Monitor } from 'lucide-react';
+
+export const faqs = [
+  { id:1, IconComponent: Layers,        question: 'Can I add or edit more than one user at a time?',           answer: 'Ut sed orci venenatis, aliquam nunc et, tempor leo. Suspendisse dolor massa, pellentesque vitae tempus non, tempor a massa. Suspendisse hendrerit massa velit, et blandit ex pulvinar in.' },
+  { id:2, IconComponent: MessageSquare, question: 'How do I edit an existing user?',                            answer: 'Nam nec ante et elit pulvinar placerat. Praesent lacinia purus in dui convallis placerat. Cras euismod a nisi ut elementum. Duis auctor eros ex, at pharetra arcu rhoncus id. Curabitur in enim justo. Nullam eget aliquet mauris.' },
+  { id:3, IconComponent: PenTool,       question: 'What is the "Additional Data" available for selection?',    answer: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce venenatis sem eu sem porta cursus. Nam sollicitudin finibus tincidunt.' },
+  { id:4, IconComponent: Shield,        question: 'How do I create and define permissions for a role?',        answer: 'Sed ut vehicula arcu, eget consequat sapien. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nam tristique et est eu vehicula.' },
+  { id:5, IconComponent: Rocket,        question: 'What admin functions are now available for RapidLite?',     answer: 'Quisque venenatis ligula et nunc aliquam, vitae blandit mi suscipit. Praesent venenatis odio nisl, id ultricies est sollicitudin vel. Ut volutpat tincidunt turpis, sed feugiat dolor euismod sit amet.' },
+  { id:6, IconComponent: Monitor,       question: 'How do I use the PSAP Information tab?',                    answer: 'Sed metus nunc, ultrices non lacus eget, venenatis cursus neque. Fusce orci dui, bibendum eleifend nisi ut, interdum condimentum diam. Aliquam erat volutpat. Suspendisse libero tellus, dignissim pulvinar ipsum in, sagittis pretium lectus.' },
+];
